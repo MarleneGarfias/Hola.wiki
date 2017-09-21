@@ -1,4 +1,3 @@
 Welcome to the Hola wiki!
 
-
-`DOM`
+Today I studied [DOM](DOM)
